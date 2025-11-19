@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ComboBox/ComboBox.vcxproj" Id="4d00c34f-0be1-4803-a452-099eab144ed3" />
+</Solution>
